@@ -106,19 +106,29 @@ This demonstrated successful event collection and alert generation, with approxi
 The following screenshots document the investigation:
 
 | Evidence | Description |
-|---|---|
-| `01-wazuh-users-group-change-overview.png` | Wazuh Users group alert overview |
-| `02-wazuh-users-group-change-fields.png` | Users group alert fields |
-| `03-wazuh-users-group-change-full-message.png` | Full Windows event message |
-| `04-windows-administrators-group-membership.png` | Administrators group membership verification |
-| `05-windows-event-4732-admin-addition.png` | Windows Security Event ID 4732 |
-| `06-wazuh-admin-group-change-overview.png` | Wazuh Administrators alert overview |
-| `07-wazuh-admin-group-change-fields.png` | Administrators alert fields |
-| `08-wazuh-admin-group-change-full-message.png` | Full Windows event message |
-| `09-windows-event-4733-admin-removal.png` | Windows Security Event ID 4733 |
-| `10-wazuh-admin-group-removal-overview.png` | Wazuh removal alert overview |
-| `11-wazuh-admin-group-removal-fields.png` | Wazuh removal alert fields |
+## Evidence Collection
 
+The following screenshots provide supporting evidence for the investigation.
+
+### Users Group Modification
+
+1. [Wazuh Users Group Alert Overview](01-wazuh-users-group-change-overview.png)
+2. [Wazuh Users Group Alert Fields](02-wazuh-users-group-change-fields.png)
+3. [Full Windows Event Message](03-wazuh-users-group-change-full-message.png)
+
+### Administrators Group Addition
+
+4. [Windows Administrators Group Membership](04-windows-administrators-group-membership.png)
+5. [Windows Security Event ID 4732](05-windows-event-4732-admin-addition.png)
+6. [Wazuh Administrators Alert Overview](06-wazuh-admin-group-change-overview.png)
+7. [Wazuh Administrators Alert Fields](07-wazuh-admin-group-change-fields.png)
+8. [Full Windows Event Message](08-wazuh-admin-group-change-full-message.png)
+
+### Administrators Group Removal
+
+9. [Windows Security Event ID 4733](09-windows-event-4733-admin-removal.png)
+10. [Wazuh Removal Alert Overview](10-wazuh-admin-group-removal-overview.png)
+11. [Wazuh Removal Alert Fields](11-wazuh-admin-group-removal-fields.png)
 ## Cleanup and Verification
 
 After evidence collection:
